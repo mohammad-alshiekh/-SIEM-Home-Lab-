@@ -1,0 +1,3 @@
+# Lab-only heuristic: alert when one source sends a burst of SYN packets.
+# This indicates a possible TCP port-scan pattern; it does not prove Nmap was used.
+alert tcp any any -> any any (msg:"LAB Nmap-like TCP SYN scan detected"; flags:S; flow:stateless; detection_filter:track by_src, count 10, seconds 10; classtype:attempted-recon; sid:1000001; rev:1;)

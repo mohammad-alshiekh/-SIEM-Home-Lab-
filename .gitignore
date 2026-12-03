@@ -1,0 +1,9 @@
+*.log
+*.evtx
+*.pcap
+*.pcapng
+*.key
+*.pem
+.env
+secrets*
+credentials*
